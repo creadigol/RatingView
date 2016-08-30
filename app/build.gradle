@@ -24,3 +24,7 @@ dependencies {
     compile 'com.android.support:appcompat-v7:24.2.0'
     compile project(':rating-view')
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
